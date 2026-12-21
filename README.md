@@ -19,7 +19,7 @@ i also make 7 apps for animators, vtubers and discord servers under **7ZONE**. *
 | **[Rittomi Studio](https://github.com/nekokokutan/rittomi)** | turns your PSD drawing into that moving character | vtubers, artists | free |
 | **[AE plug-ins](https://github.com/nekokokutan/ae-plugins)** | physics, 3D, light, particles and liquid in After Effects | animators | paid, free trial |
 | **[Nexus](https://github.com/nekokokutan/nexus)** | a panel with 40+ tools inside After Effects | animators | free |
-| **[Flare](https://github.com/nekokokutan/flare)** | alerts from your networks, on your PC or Discord | creators | free, open source |
+| **[Flare](https://github.com/nekokokutan/flare)** (beta) | alerts from your networks, on your PC or Discord | creators | free, open source |
 | **[Nowbar](https://github.com/nekokokutan/nowbar)** | shows the song you're playing on stream | streamers | free, open source |
 | **[Flow](https://github.com/nekokokutan/flow)** | a bot that runs your Discord server | server owners | free, premium extras |
 
@@ -57,7 +57,7 @@ browser, docs, subtitles, downloads, render queue and audio mixer, without leavi
 <img src="media/nexus-search.gif" width="49%" alt="Nexus tool search">
 </p>
 
-### ✦ [Flare](https://github.com/nekokokutan/flare)
+### ✦ [Flare](https://github.com/nekokokutan/flare) <sub>beta</sub>
 
 VGen, Twitch, YouTube, X and more. alerts pop up on your screen, in any corner you pick, and game mode holds them while you're in a fullscreen game. Discord is optional. the app is in portuguese for now.
 **[download](https://github.com/nekokokutan/flare/releases/latest)** · **[see more](https://github.com/nekokokutan/flare)**
