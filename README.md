@@ -10,8 +10,8 @@ i also build tools for animators and vtubers under **7ZONE**. **never ai art.**
 <a href="https://github.com/nekokokutan/rittomi"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nekokokutan/nekokokutan/main/media/apps/rittomi-studio-dark.png"><img src="https://raw.githubusercontent.com/nekokokutan/nekokokutan/main/media/apps/rittomi-studio-light.png" width="96" alt="Rittomi Studio"></picture></a>
 <a href="https://github.com/nekokokutan/ae-plugins"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nekokokutan/nekokokutan/main/media/apps/ae-plugins-dark.png"><img src="https://raw.githubusercontent.com/nekokokutan/nekokokutan/main/media/apps/ae-plugins-light.png" width="96" alt="AE plug-ins"></picture></a>
 <a href="https://github.com/nekokokutan/nexus"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nekokokutan/nekokokutan/main/media/apps/nexus-dark.png"><img src="https://raw.githubusercontent.com/nekokokutan/nekokokutan/main/media/apps/nexus-light.png" width="96" alt="Nexus"></picture></a>
-<a href="https://github.com/nekokokutan/vigia"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nekokokutan/nekokokutan/main/media/apps/vigia-dark.png"><img src="https://raw.githubusercontent.com/nekokokutan/nekokokutan/main/media/apps/vigia-light.png" width="96" alt="Vigia"></picture></a>
-<a href="https://github.com/nekokokutan/7-widget"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nekokokutan/nekokokutan/main/media/apps/7-widget-dark.png"><img src="https://raw.githubusercontent.com/nekokokutan/nekokokutan/main/media/apps/7-widget-light.png" width="96" alt="7-Widget"></picture></a>
+<a href="https://github.com/nekokokutan/flare"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nekokokutan/nekokokutan/main/media/apps/vigia-dark.png"><img src="https://raw.githubusercontent.com/nekokokutan/nekokokutan/main/media/apps/vigia-light.png" width="96" alt="Flare"></picture></a>
+<a href="https://github.com/nekokokutan/nowbar"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nekokokutan/nekokokutan/main/media/apps/7-widget-dark.png"><img src="https://raw.githubusercontent.com/nekokokutan/nekokokutan/main/media/apps/7-widget-light.png" width="96" alt="Nowbar"></picture></a>
 <a href="https://github.com/nekokokutan/7zone-bot"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nekokokutan/nekokokutan/main/media/apps/7zone-bot-dark.png"><img src="https://raw.githubusercontent.com/nekokokutan/nekokokutan/main/media/apps/7zone-bot-light.png" width="96" alt="Flow"></picture></a>
 </p>
 
@@ -51,24 +51,24 @@ a free After Effects panel: browser, docs, subtitles, downloads, render queue, a
 <img src="media/nexus-search.gif" width="49%" alt="Nexus tool search">
 </p>
 
-### ✦ Vigia
+### ✦ Flare
 
 open source. alerts from VGen, Twitch, YouTube, X and more, each in its own Discord channel.
-**[download](https://github.com/nekokokutan/vigia)**
+**[download](https://github.com/nekokokutan/flare)**
 
 <p>
-<img src="media/vigia-add.gif" width="49%" alt="Vigia add an alert">
-<img src="media/vigia-look.gif" width="49%" alt="Vigia on Discord">
+<img src="media/vigia-add.gif" width="49%" alt="Flare add an alert">
+<img src="media/vigia-look.gif" width="49%" alt="Flare on Discord">
 </p>
 
-### ✦ 7-Widget
+### ✦ Nowbar
 
 open source. a now-playing card for OBS: 11 layouts, colors from the cover, works with any player.
-**[download](https://github.com/nekokokutan/7-widget)**
+**[download](https://github.com/nekokokutan/nowbar)**
 
 <p>
-<img src="media/7widget-skins.gif" width="49%" alt="7-Widget layouts">
-<img src="media/7widget-colors.gif" width="49%" alt="7-Widget colors from the cover">
+<img src="media/7widget-skins.gif" width="49%" alt="Nowbar layouts">
+<img src="media/7widget-colors.gif" width="49%" alt="Nowbar colors from the cover">
 </p>
 
 ### ✦ Flow | Discord Bot
