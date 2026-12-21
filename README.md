@@ -1,5 +1,3 @@
-<img src="media/banner.png" width="100%" alt="neko_kokutan ✦ 7ZONE">
-
 ### hey, i'm neko_kokutan ✦
 
 furry 2d animator & dev. hand-animated art, emotes & wallpapers.
