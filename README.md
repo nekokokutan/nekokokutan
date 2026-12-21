@@ -32,7 +32,6 @@ a free After Effects panel: browser, docs, subtitles, downloads, render queue, a
 - **[Rittomi](https://github.com/nekokokutan/rittomi)** – your vtuber live in OBS. free, windows.
 - **[Vigia](https://github.com/nekokokutan/vigia)** – open source. alerts from VGen, Twitch, YouTube, X and more, each in its own Discord channel.
 - **[7ZONE bot](https://github.com/nekokokutan/7zone-bot)** – the Discord bot from my server.
-- **[Fire Project](https://nekokokutan.gumroad.com/l/uktovv)** – stylized, fully customizable fire for After Effects.
 
 ---
 
