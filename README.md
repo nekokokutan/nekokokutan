@@ -61,9 +61,9 @@ open source. a now-playing card for OBS: 11 layouts, colors from the cover, work
 <img src="media/7widget-colors.gif" width="49%" alt="7-Widget colors from the cover">
 </p>
 
-### ✦ 7ZONE bot
+### ✦ Flow | Discord Bot
 
-the Discord bot from my server: downloads, conversions, music and more. **[more](https://github.com/nekokokutan/7zone-bot)**
+Flow, a free Discord bot for your server: moderation, tickets, music, fishing, minigames and translation. **[add it](https://github.com/nekokokutan/7zone-bot)**
 
 ---
 
