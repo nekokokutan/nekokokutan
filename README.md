@@ -51,6 +51,16 @@ open source. alerts from VGen, Twitch, YouTube, X and more, each in its own Disc
 <img src="media/vigia-look.gif" width="49%" alt="Vigia on Discord">
 </p>
 
+### ✦ 7-Widget
+
+open source. a now-playing card for OBS: 11 layouts, colors from the cover, works with any player.
+**[download](https://github.com/nekokokutan/7-widget)**
+
+<p>
+<img src="media/7widget-skins.gif" width="49%" alt="7-Widget layouts">
+<img src="media/7widget-colors.gif" width="49%" alt="7-Widget colors from the cover">
+</p>
+
 ### ✦ 7ZONE bot
 
 the Discord bot from my server: downloads, conversions, music and more. **[more](https://github.com/nekokokutan/7zone-bot)**
