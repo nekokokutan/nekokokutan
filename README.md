@@ -3,7 +3,7 @@
 ### hey, i'm neko_kokutan ✦
 
 furry 2d animator & dev. hand-animated art, emotes & wallpapers.
-i also build tools for animators and vtubers under **7ZONE**. **never ai art.**
+i also make 7 apps for animators, vtubers and discord servers under **7ZONE**. **never ai art.**
 
 <p align="center">
 <a href="https://github.com/nekokokutan/rittomi"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nekokokutan/nekokokutan/main/media/apps/rittomi-dark.png"><img src="https://raw.githubusercontent.com/nekokokutan/nekokokutan/main/media/apps/rittomi-light.png" width="96" alt="Rittomi"></picture></a>
@@ -15,12 +15,24 @@ i also build tools for animators and vtubers under **7ZONE**. **never ai art.**
 <a href="https://github.com/nekokokutan/flow"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nekokokutan/nekokokutan/main/media/apps/7zone-bot-dark.png"><img src="https://raw.githubusercontent.com/nekokokutan/nekokokutan/main/media/apps/7zone-bot-light.png" width="96" alt="Flow"></picture></a>
 </p>
 
+| app | what it does | who it's for | price |
+|---|---|---|---|
+| **[Rittomi](https://github.com/nekokokutan/rittomi)** | your character, live in OBS | vtubers | free |
+| **[Rittomi Studio](https://github.com/nekokokutan/rittomi)** | turns your PSD drawing into that moving character | vtubers, artists | free |
+| **[AE plug-ins](https://github.com/nekokokutan/ae-plugins)** | physics, 3D, light, particles and liquid in After Effects | animators | paid, free trial |
+| **[Nexus](https://github.com/nekokokutan/nexus)** | a panel with 40+ tools inside After Effects | animators | free |
+| **[Flare](https://github.com/nekokokutan/flare)** | alerts from your networks, on your PC or Discord | creators | free, open source |
+| **[Nowbar](https://github.com/nekokokutan/nowbar)** | shows the song you're playing on stream | streamers | free, open source |
+| **[Flow](https://github.com/nekokokutan/flow)** | a bot that runs your Discord server | server owners | free, premium extras |
+
+<p align="center"><sub>all for windows, except Flow, which lives on Discord. downloads are on each app's Releases page, and every app page has an "Is it safe?" part.</sub></p>
+
 ---
 
-### ✦ [Rittomi](https://github.com/nekokokutan/rittomi)
+### ✦ [Rittomi + Rittomi Studio](https://github.com/nekokokutan/rittomi)
 
-your vtuber live in OBS. sleeps in the tray until OBS calls, moves its mouth when you talk. free, windows.
-**[download](https://github.com/nekokokutan/rittomi)**
+Rittomi puts your vtuber in OBS and moves its mouth when you talk. it waits in the background until OBS opens it. Studio is where your drawing learns to move.
+**[download](https://github.com/nekokokutan/rittomi/releases/latest)** · **[see more](https://github.com/nekokokutan/rittomi)**
 
 <p>
 <img src="media/rittomi-live.gif" width="49%" alt="Rittomi live in OBS">
@@ -29,22 +41,18 @@ your vtuber live in OBS. sleeps in the tray until OBS calls, moves its mouth whe
 
 ### ✦ [7ZONE plug-ins for After Effects](https://github.com/nekokokutan/ae-plugins)
 
-real physics, real 3D and real light, driven by your comp's own camera and lights. free trial.
-**[see them all](https://github.com/nekokokutan/ae-plugins)** · **[get them on gumroad](https://nekokokutan.gumroad.com/l/7zone_plugins_ae)**
+five of them: 7PhysX, 7Poly, 7Lume, 7Flux and 7Liquid. they follow your comp's own camera and lights. the trial has everything, with a watermark on the render.
+**[free trial](https://github.com/nekokokutan/ae-plugins/releases/latest)** · **[see all five](https://github.com/nekokokutan/ae-plugins)** · **[buy on gumroad](https://nekokokutan.gumroad.com/l/7zone_plugins_ae)**
 
 <p>
-<img src="media/7physx.gif" width="49%" alt="7PhysX">
-<img src="media/7physx-2.gif" width="49%" alt="7PhysX">
-<img src="media/7poly.gif" width="49%" alt="7Poly">
-<img src="media/7lume.gif" width="49%" alt="7Lume">
-<img src="media/7flux.gif" width="49%" alt="7Flux">
-<img src="media/7liquid.gif" width="49%" alt="7Liquid">
+<img src="media/7physx-2.gif" width="49%" alt="7PhysX: a pendulum and colliders">
+<img src="media/7liquid.gif" width="49%" alt="7Liquid: liquid that fills, pours and splashes">
 </p>
 
 ### ✦ [Nexus](https://github.com/nekokokutan/nexus)
 
-a free After Effects panel: browser, docs, subtitles, downloads, render queue, audio mixer and 40+ tools.
-**[download](https://github.com/nekokokutan/nexus)**
+browser, docs, subtitles, downloads, render queue and audio mixer, without leaving After Effects.
+**[download](https://github.com/nekokokutan/nexus/releases/latest)** · **[see more](https://github.com/nekokokutan/nexus)**
 
 <p>
 <img src="media/nexus-ease.gif" width="49%" alt="Nexus ease graph">
@@ -53,20 +61,18 @@ a free After Effects panel: browser, docs, subtitles, downloads, render queue, a
 
 ### ✦ [Flare](https://github.com/nekokokutan/flare)
 
-open source. alerts from VGen, Twitch, YouTube, X and more, each in its own Discord channel.
-**[download](https://github.com/nekokokutan/flare)**
+VGen, Twitch, YouTube, X and more. alerts pop up on your screen, in any corner you pick, and game mode holds them while you're in a fullscreen game. Discord is optional. the app is in portuguese for now.
+**[download](https://github.com/nekokokutan/flare/releases/latest)** · **[see more](https://github.com/nekokokutan/flare)**
 
 <p>
-<img src="media/vigia-add.gif" width="49%" alt="Flare add an alert">
 <img src="media/vigia-alert.gif" width="49%" alt="Flare alerts on your screen">
 <img src="media/vigia-game.gif" width="49%" alt="Flare game mode">
-<img src="media/vigia-look.gif" width="49%" alt="Flare on Discord">
 </p>
 
 ### ✦ [Nowbar](https://github.com/nekokokutan/nowbar)
 
-open source. a now-playing card for OBS: 11 layouts, colors from the cover, works with any player.
-**[download](https://github.com/nekokokutan/nowbar)**
+a now-playing card for OBS. 11 layouts, colors from the album cover, works with Spotify, YouTube or any player.
+**[download](https://github.com/nekokokutan/nowbar/releases/latest)** · **[see more](https://github.com/nekokokutan/nowbar)**
 
 <p>
 <img src="media/7widget-skins.gif" width="49%" alt="Nowbar layouts">
@@ -75,7 +81,13 @@ open source. a now-playing card for OBS: 11 layouts, colors from the cover, work
 
 ### ✦ [Flow | Discord Bot](https://github.com/nekokokutan/flow)
 
-Flow, a free Discord bot for your server: moderation, tickets, music, fishing, minigames and translation. **[add it](https://github.com/nekokokutan/flow)**
+moderation, tickets, music, fishing, minigames and translation in one bot. nothing to download.
+**[add it to your server](https://discord.com/oauth2/authorize?client_id=1511371146585571438&permissions=1421084191990&scope=bot%20applications.commands)** · **[see more](https://github.com/nekokokutan/flow)**
+
+<p>
+<img src="https://raw.githubusercontent.com/nekokokutan/flow/main/media/fish.gif" width="49%" alt="Flow fishing game">
+<img src="https://raw.githubusercontent.com/nekokokutan/flow/main/media/music.gif" width="49%" alt="Flow playing music in a voice call">
+</p>
 
 ---
 
