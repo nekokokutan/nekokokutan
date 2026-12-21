@@ -17,7 +17,7 @@ i also build tools for animators and vtubers under **7ZONE**. **never ai art.**
 
 ---
 
-### ✦ Rittomi
+### ✦ [Rittomi](https://github.com/nekokokutan/rittomi)
 
 your vtuber live in OBS. sleeps in the tray until OBS calls, moves its mouth when you talk. free, windows.
 **[download](https://github.com/nekokokutan/rittomi)**
@@ -27,7 +27,7 @@ your vtuber live in OBS. sleeps in the tray until OBS calls, moves its mouth whe
 <img src="media/rittomi-studio.gif" width="49%" alt="Rittomi Studio">
 </p>
 
-### ✦ 7ZONE plug-ins for After Effects
+### ✦ [7ZONE plug-ins for After Effects](https://github.com/nekokokutan/ae-plugins)
 
 real physics, real 3D and real light, driven by your comp's own camera and lights. free trial.
 **[see them all](https://github.com/nekokokutan/ae-plugins)** · **[get them on gumroad](https://nekokokutan.gumroad.com/l/7zone_plugins_ae)**
@@ -41,7 +41,7 @@ real physics, real 3D and real light, driven by your comp's own camera and light
 <img src="media/7liquid.gif" width="49%" alt="7Liquid">
 </p>
 
-### ✦ Nexus
+### ✦ [Nexus](https://github.com/nekokokutan/nexus)
 
 a free After Effects panel: browser, docs, subtitles, downloads, render queue, audio mixer and 40+ tools.
 **[download](https://github.com/nekokokutan/nexus)**
@@ -51,7 +51,7 @@ a free After Effects panel: browser, docs, subtitles, downloads, render queue, a
 <img src="media/nexus-search.gif" width="49%" alt="Nexus tool search">
 </p>
 
-### ✦ Flare
+### ✦ [Flare](https://github.com/nekokokutan/flare)
 
 open source. alerts from VGen, Twitch, YouTube, X and more, each in its own Discord channel.
 **[download](https://github.com/nekokokutan/flare)**
@@ -61,7 +61,7 @@ open source. alerts from VGen, Twitch, YouTube, X and more, each in its own Disc
 <img src="media/vigia-look.gif" width="49%" alt="Flare on Discord">
 </p>
 
-### ✦ Nowbar
+### ✦ [Nowbar](https://github.com/nekokokutan/nowbar)
 
 open source. a now-playing card for OBS: 11 layouts, colors from the cover, works with any player.
 **[download](https://github.com/nekokokutan/nowbar)**
@@ -71,7 +71,7 @@ open source. a now-playing card for OBS: 11 layouts, colors from the cover, work
 <img src="media/7widget-colors.gif" width="49%" alt="Nowbar colors from the cover">
 </p>
 
-### ✦ Flow | Discord Bot
+### ✦ [Flow | Discord Bot](https://github.com/nekokokutan/flow)
 
 Flow, a free Discord bot for your server: moderation, tickets, music, fishing, minigames and translation. **[add it](https://github.com/nekokokutan/flow)**
 
