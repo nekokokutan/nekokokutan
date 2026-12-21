@@ -58,6 +58,8 @@ open source. alerts from VGen, Twitch, YouTube, X and more, each in its own Disc
 
 <p>
 <img src="media/vigia-add.gif" width="49%" alt="Flare add an alert">
+<img src="media/vigia-alert.gif" width="49%" alt="Flare alerts on your screen">
+<img src="media/vigia-game.gif" width="49%" alt="Flare game mode">
 <img src="media/vigia-look.gif" width="49%" alt="Flare on Discord">
 </p>
 
