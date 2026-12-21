@@ -92,3 +92,5 @@ moderation, tickets, music, fishing, minigames and translation in one bot. nothi
 ---
 
 [gumroad](https://nekokokutan.gumroad.com) · [vgen](https://vgen.co/kokutan) · [x](https://x.com/Neko_Kokutan) · [bluesky](https://bsky.app/profile/nekokokutan.bsky.social) · [youtube](https://youtube.com/@Neko_Kokutan) · [7zone.com.br](https://7zone.com.br)
+
+<sub>the character up top is Lazy, mine, drawn by Cherry The Huskie.</sub>
