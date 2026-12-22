@@ -84,8 +84,8 @@ a now-playing card for OBS. 19 layouts, song lyrics, colors from the album cover
 **[download](https://github.com/nekokokutan/nowbar/releases/latest)** · **[see more](https://github.com/nekokokutan/nowbar)**
 
 <p>
-<img src="https://raw.githubusercontent.com/nekokokutan/nowbar/main/media/skins-192.gif" width="49%" alt="Nowbar layouts">
-<img src="https://raw.githubusercontent.com/nekokokutan/nowbar/main/media/lyrics-192.gif" width="49%" alt="Nowbar: new looks, with lyrics that light up word by word">
+<img src="https://raw.githubusercontent.com/nekokokutan/nowbar/main/media/skins-193.gif" width="49%" alt="Nowbar layouts">
+<img src="https://raw.githubusercontent.com/nekokokutan/nowbar/main/media/lyrics-193.gif" width="49%" alt="Nowbar: new looks, with lyrics that light up word by word">
 </p>
 
 ### ✦ [Whisk](https://github.com/nekokokutan/whisk) <sub>beta</sub>
