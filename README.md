@@ -31,7 +31,7 @@
 
 <p align="center"><sub>all for windows, except Flow, which lives on Discord. downloads are on each app's Releases page, and every app page has an "Is it safe?" part. what each one does with your data: <a href="https://github.com/nekokokutan/nekokokutan/blob/main/PRIVACY.md">privacy</a>.</sub></p>
 
-<p align="center"><sub>the code of Flare and Nowbar is public so you can check that it's safe and suggest improvements. please don't copy it, share it or sell it. they're indie, made by one person, free, with nothing to buy inside. if you like them, support who makes them: share the official page, send an idea, or just say hi on <a href="https://dc.7zone.com.br">Discord</a>.</sub></p>
+<p align="center"><sub>the code of Flare, Nowbar, Whisk and Tikko is public so you can check that it's safe and suggest improvements. please don't copy it, share it or sell it. they're indie, made by one person, free, with nothing to buy inside. if you like them, support who makes them: share the official page, send an idea, or just say hi on <a href="https://dc.7zone.com.br">Discord</a>.</sub></p>
 <p align="center"><sub>🇧🇷 o código do Flare e da Nowbar é público para você conferir se é seguro e sugerir melhorias. por favor, não copie, não compartilhe nem venda. são projetos independentes, feitos por uma pessoa só, grátis e sem nada à venda dentro. se você gosta, apoie quem faz.</sub></p>
 
 ---
