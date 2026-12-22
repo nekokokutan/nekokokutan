@@ -97,8 +97,8 @@ how long did you really work on that? pick your programs and Tikko counts the ti
 **[download](https://github.com/nekokokutan/tikko/releases/latest)** · **[see more](https://github.com/nekokokutan/tikko)**
 
 <p>
-<img src="https://raw.githubusercontent.com/nekokokutan/tikko/main/media/today.png" width="49%" alt="Tikko today">
-<img src="https://raw.githubusercontent.com/nekokokutan/tikko/main/media/summary-month.png" width="49%" alt="Tikko month summary">
+<img src="https://raw.githubusercontent.com/nekokokutan/tikko/main/media/tikko-count.gif" width="49%" alt="Tikko counting the program in front">
+<img src="https://raw.githubusercontent.com/nekokokutan/tikko/main/media/tikko-summary.gif" width="49%" alt="Tikko week, month and year">
 </p>
 
 ### ✦ [Flow | Discord Bot](https://github.com/nekokokutan/flow)
