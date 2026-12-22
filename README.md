@@ -100,7 +100,7 @@ how long did you really work on that? pick your programs and Tikko counts the ti
 
 <p>
 <img src="https://raw.githubusercontent.com/nekokokutan/tikko/main/media/tikko-count.gif" width="49%" alt="Tikko counting the program in front">
-<img src="https://raw.githubusercontent.com/nekokokutan/tikko/main/media/tikko-summary.gif" width="49%" alt="Tikko week, month and year">
+<img src="https://raw.githubusercontent.com/nekokokutan/tikko/main/media/tikko-summary-102.gif" width="49%" alt="Tikko week, month and year">
 </p>
 
 ### ✦ [Flow | Discord Bot](https://github.com/nekokokutan/flow)
