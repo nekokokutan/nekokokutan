@@ -113,8 +113,12 @@ moderation, tickets, music, fishing, minigames and translation in one bot. nothi
 <img src="https://raw.githubusercontent.com/nekokokutan/flow/main/media/music.gif" width="49%" alt="Flow playing music in a voice call">
 </p>
 
+### ✦ come say hi
+
+bugs, ideas, or need help with an app? all of that lives on the **[7ZONE discord](https://dc.7zone.com.br)**. english and portuguese are both fine.
+
 ---
 
-[gumroad](https://nekokokutan.gumroad.com) · [vgen](https://vgen.co/kokutan) · [x](https://x.com/Neko_Kokutan) · [bluesky](https://bsky.app/profile/nekokokutan.bsky.social) · [youtube](https://youtube.com/@Neko_Kokutan) · [7zone.com.br](https://7zone.com.br)
+[discord](https://dc.7zone.com.br) · [gumroad](https://nekokokutan.gumroad.com) · [vgen](https://vgen.co/kokutan) · [x](https://x.com/Neko_Kokutan) · [bluesky](https://bsky.app/profile/nekokokutan.bsky.social) · [youtube](https://youtube.com/@Neko_Kokutan) · [7zone.com.br](https://7zone.com.br)
 
 <sub>the character in the Rittomi demos is Lazy, mine, drawn by Cherry The Huskie.</sub>
