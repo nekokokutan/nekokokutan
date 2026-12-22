@@ -23,13 +23,16 @@
 | **[Rittomi Studio](https://github.com/nekokokutan/rittomi)** | turns your PSD drawing into that moving character | vtubers, artists | free | [download](https://github.com/nekokokutan/rittomi/releases/latest) |
 | **[AE plug-ins](https://github.com/nekokokutan/ae-plugins)** | physics, 3D, light, particles and liquid in After Effects | animators | paid, free trial | [download](https://github.com/nekokokutan/ae-plugins/releases/latest) |
 | **[Nexus](https://github.com/nekokokutan/nexus)** | a panel with 40+ tools inside After Effects | animators | free | [download](https://github.com/nekokokutan/nexus/releases/latest) |
-| **[Flare](https://github.com/nekokokutan/flare)** (beta) | alerts from your networks, on your PC or Discord | creators | free, open source | [download](https://github.com/nekokokutan/flare/releases/latest) |
-| **[Nowbar](https://github.com/nekokokutan/nowbar)** | shows the song you're playing on stream | streamers | free, open source | [download](https://github.com/nekokokutan/nowbar/releases/latest) |
+| **[Flare](https://github.com/nekokokutan/flare)** (beta) | alerts from your networks, on your PC or Discord | creators | free | [download](https://github.com/nekokokutan/flare/releases/latest) |
+| **[Nowbar](https://github.com/nekokokutan/nowbar)** | shows the song you're playing on stream | streamers | free | [download](https://github.com/nekokokutan/nowbar/releases/latest) |
 | **[Whisk](https://github.com/nekokokutan/whisk)** (beta) | frees up memory and clears temp files | anyone on windows | free | [download](https://github.com/nekokokutan/whisk/releases/latest) |
 | **[Tikko](https://github.com/nekokokutan/tikko)** (beta) | counts the time you spend in each program | freelancers, anyone curious | free | [download](https://github.com/nekokokutan/tikko/releases/latest) |
 | **[Flow](https://github.com/nekokokutan/flow)** | a bot that runs your Discord server | server owners | free, premium extras | [add](https://discord.com/oauth2/authorize?client_id=1511371146585571438&permissions=1421084191990&scope=bot%20applications.commands) |
 
 <p align="center"><sub>all for windows, except Flow, which lives on Discord. downloads are on each app's Releases page, and every app page has an "Is it safe?" part. what each one does with your data: <a href="https://github.com/nekokokutan/nekokokutan/blob/main/PRIVACY.md">privacy</a>.</sub></p>
+
+<p align="center"><sub>the code of Flare and Nowbar is public so you can check that it's safe and suggest improvements. please don't copy it, share it or sell it. they're indie, made by one person, free, with nothing to buy inside. if you like them, support who makes them: share the official page, send an idea, or just say hi on <a href="https://dc.7zone.com.br">Discord</a>.</sub></p>
+<p align="center"><sub>🇧🇷 o código do Flare e da Nowbar é público para você conferir se é seguro e sugerir melhorias. por favor, não copie, não compartilhe nem venda. são projetos independentes, feitos por uma pessoa só, grátis e sem nada à venda dentro. se você gosta, apoie quem faz.</sub></p>
 
 ---
 
