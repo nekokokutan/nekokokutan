@@ -78,9 +78,10 @@ a now-playing card for OBS. 11 layouts, colors from the album cover, works with 
 **[download](https://github.com/nekokokutan/nowbar/releases/latest)** · **[see more](https://github.com/nekokokutan/nowbar)**
 
 <p>
-<img src="media/7widget-skins.gif" width="49%" alt="Nowbar layouts">
-<img src="media/7widget-colors.gif" width="49%" alt="Nowbar colors from the cover">
+<img src="https://raw.githubusercontent.com/nekokokutan/nowbar/main/media/skins-150.gif" width="49%" alt="Nowbar layouts">
+<img src="https://raw.githubusercontent.com/nekokokutan/nowbar/main/media/colors-150.gif" width="49%" alt="Nowbar colors from the cover">
 </p>
+<sub>game behind it: <a href="https://redeclipse.net">Red Eclipse</a>, free and open source, CC BY-SA.</sub>
 
 ### ✦ [Whisk](https://github.com/nekokokutan/whisk) <sub>beta</sub>
 
