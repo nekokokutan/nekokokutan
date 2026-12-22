@@ -90,12 +90,12 @@ a now-playing card for OBS. 19 layouts, song lyrics, colors from the album cover
 
 ### ✦ [Whisk](https://github.com/nekokokutan/whisk) <sub>beta</sub>
 
-pc feeling full? one click frees up memory, another clears old temp files. it never touches the program you're using. playing? turn on game mode and it frees memory when a game opens, then stays quiet.
+pc feeling full? one click frees up memory, another clears old temp files. it never touches the program you're using. playing? turn on game mode and it frees memory when a game opens, then stays quiet. it also tells you when a program freezes.
 **[download](https://github.com/nekokokutan/whisk/releases/latest)** · **[see more](https://github.com/nekokokutan/whisk)**
 
 <p>
-<img src="https://raw.githubusercontent.com/nekokokutan/whisk/main/media/whisk-free.gif" width="49%" alt="Whisk freeing memory with one click">
-<img src="https://raw.githubusercontent.com/nekokokutan/whisk/main/media/whisk-cleanup-120.gif" width="49%" alt="Whisk clearing old temp files">
+<img src="https://raw.githubusercontent.com/nekokokutan/whisk/main/media/whisk-free-130.gif" width="49%" alt="Whisk freeing memory with one click">
+<img src="https://raw.githubusercontent.com/nekokokutan/whisk/main/media/whisk-summary-130.gif" width="49%" alt="Whisk summary of what was freed">
 </p>
 
 ### ✦ [Tikko](https://github.com/nekokokutan/tikko) <sub>beta</sub>
