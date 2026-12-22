@@ -1,7 +1,7 @@
 ### hey, i'm neko_kokutan ✦
 
 furry 2d animator & dev. hand-animated art, emotes & wallpapers.
-i also make 8 apps for animators, vtubers, discord servers and your pc under **7ZONE**. **never ai art.**
+i also make 9 apps for animators, vtubers, discord servers and your pc under **7ZONE**. **never ai art.**
 
 <p align="center">
 <a href="https://github.com/nekokokutan/rittomi"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nekokokutan/nekokokutan/main/media/apps/rittomi-dark.png"><img src="https://raw.githubusercontent.com/nekokokutan/nekokokutan/main/media/apps/rittomi-light.png" width="96" alt="Rittomi"></picture></a>
@@ -11,6 +11,7 @@ i also make 8 apps for animators, vtubers, discord servers and your pc under **7
 <a href="https://github.com/nekokokutan/flare"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nekokokutan/nekokokutan/main/media/apps/vigia-dark.png"><img src="https://raw.githubusercontent.com/nekokokutan/nekokokutan/main/media/apps/vigia-light.png" width="96" alt="Flare"></picture></a>
 <a href="https://github.com/nekokokutan/nowbar"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nekokokutan/nekokokutan/main/media/apps/7-widget-dark.png"><img src="https://raw.githubusercontent.com/nekokokutan/nekokokutan/main/media/apps/7-widget-light.png" width="96" alt="Nowbar"></picture></a>
 <a href="https://github.com/nekokokutan/whisk"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nekokokutan/nekokokutan/main/media/apps/whisk-dark.png"><img src="https://raw.githubusercontent.com/nekokokutan/nekokokutan/main/media/apps/whisk-light.png" width="96" alt="Whisk"></picture></a>
+<a href="https://github.com/nekokokutan/tikko"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nekokokutan/nekokokutan/main/media/apps/tikko-dark.png"><img src="https://raw.githubusercontent.com/nekokokutan/nekokokutan/main/media/apps/tikko-light.png" width="96" alt="Tikko"></picture></a>
 <a href="https://github.com/nekokokutan/flow"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nekokokutan/nekokokutan/main/media/apps/7zone-bot-dark.png"><img src="https://raw.githubusercontent.com/nekokokutan/nekokokutan/main/media/apps/7zone-bot-light.png" width="96" alt="Flow"></picture></a>
 </p>
 
@@ -23,6 +24,7 @@ i also make 8 apps for animators, vtubers, discord servers and your pc under **7
 | **[Flare](https://github.com/nekokokutan/flare)** (beta) | alerts from your networks, on your PC or Discord | creators | free, open source |
 | **[Nowbar](https://github.com/nekokokutan/nowbar)** | shows the song you're playing on stream | streamers | free, open source |
 | **[Whisk](https://github.com/nekokokutan/whisk)** (beta) | frees up memory and clears old junk | anyone on windows | free |
+| **[Tikko](https://github.com/nekokokutan/tikko)** (beta) | counts the time you spend in each program | freelancers, anyone curious | free |
 | **[Flow](https://github.com/nekokokutan/flow)** | a bot that runs your Discord server | server owners | free, premium extras |
 
 <p align="center"><sub>all for windows, except Flow, which lives on Discord. downloads are on each app's Releases page, and every app page has an "Is it safe?" part.</sub></p>
@@ -87,6 +89,16 @@ pc feeling full? one click frees up memory, another clears old temp files. it ne
 <p>
 <img src="https://raw.githubusercontent.com/nekokokutan/whisk/main/media/whisk-free.gif" width="49%" alt="Whisk freeing memory with one click">
 <img src="https://raw.githubusercontent.com/nekokokutan/whisk/main/media/whisk-cleanup.gif" width="49%" alt="Whisk clearing old temp files">
+</p>
+
+### ✦ [Tikko](https://github.com/nekokokutan/tikko) <sub>beta</sub>
+
+how long did you really work on that? pick your programs and Tikko counts the time in each one, by itself. your times stay on your pc.
+**[download](https://github.com/nekokokutan/tikko/releases/latest)** · **[see more](https://github.com/nekokokutan/tikko)**
+
+<p>
+<img src="https://raw.githubusercontent.com/nekokokutan/tikko/main/media/today.png" width="49%" alt="Tikko today">
+<img src="https://raw.githubusercontent.com/nekokokutan/tikko/main/media/summary-month.png" width="49%" alt="Tikko month summary">
 </p>
 
 ### ✦ [Flow | Discord Bot](https://github.com/nekokokutan/flow)
