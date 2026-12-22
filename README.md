@@ -85,8 +85,8 @@ pc feeling full? one click frees up memory, another clears old temp files. it ne
 **[download](https://github.com/nekokokutan/whisk/releases/latest)** · **[see more](https://github.com/nekokokutan/whisk)**
 
 <p>
-<img src="https://raw.githubusercontent.com/nekokokutan/whisk/main/media/home.png" width="49%" alt="Whisk home, with memory and disk use">
-<img src="https://raw.githubusercontent.com/nekokokutan/whisk/main/media/cleanup.png" width="49%" alt="Whisk cleanup">
+<img src="https://raw.githubusercontent.com/nekokokutan/whisk/main/media/whisk-free.gif" width="49%" alt="Whisk freeing memory with one click">
+<img src="https://raw.githubusercontent.com/nekokokutan/whisk/main/media/whisk-cleanup.gif" width="49%" alt="Whisk clearing old temp files">
 </p>
 
 ### ✦ [Flow | Discord Bot](https://github.com/nekokokutan/flow)
