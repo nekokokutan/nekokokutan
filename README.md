@@ -43,7 +43,7 @@ Rittomi puts your vtuber in OBS and moves its mouth when you talk. it waits in t
 
 <p>
 <img src="https://raw.githubusercontent.com/nekokokutan/rittomi/main/media/live-obs-2.gif" width="49%" alt="Rittomi live in OBS">
-<img src="media/rittomi-studio.gif" width="49%" alt="Rittomi Studio">
+<img src="media/rittomi-studio-2.gif" width="49%" alt="Rittomi Studio">
 </p>
 <sub>game: <a href="https://redeclipse.net">Red Eclipse</a>, free and open source, CC BY-SA.</sub>
 
@@ -74,8 +74,8 @@ browser, docs, subtitles, downloads, render queue and audio mixer, without leavi
 **[download](https://github.com/nekokokutan/nexus/releases/latest)** · **[see more](https://github.com/nekokokutan/nexus)**
 
 <p>
-<img src="media/nexus-ease.gif" width="49%" alt="Nexus ease graph">
-<img src="media/nexus-search.gif" width="49%" alt="Nexus tool search">
+<img src="media/nexus-ease-2.gif" width="49%" alt="Nexus ease graph">
+<img src="media/nexus-search-2.gif" width="49%" alt="Nexus tool search">
 </p>
 
 ### ✦ [Nowbar](https://github.com/nekokokutan/nowbar)
