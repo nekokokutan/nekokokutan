@@ -45,14 +45,13 @@ Rittomi puts your vtuber in OBS and moves its mouth when you talk. it waits in t
 
 ### ✦ [Flare](https://github.com/nekokokutan/flare) <sub>beta</sub>
 
-VGen, Twitch, YouTube, X and more. alerts pop up on your screen, in any corner you pick, and game mode holds them while you're in a fullscreen game, or shows them without taking your mouse. Discord is optional, and you can take your alerts to another pc.
+VGen, Twitch, YouTube, X and more. alerts pop up on your screen, in any corner you pick, and while you're in a fullscreen game they wait until you leave it. Discord is optional, and you can take your alerts to another pc.
 **[download](https://github.com/nekokokutan/flare/releases/latest)** · **[see more](https://github.com/nekokokutan/flare)**
 
 <p>
 <img src="https://raw.githubusercontent.com/nekokokutan/flare/main/media/alert-215.gif" width="49%" alt="Flare alerts on your screen">
-<img src="https://raw.githubusercontent.com/nekokokutan/flare/main/media/game-215.gif" width="49%" alt="Flare game mode">
+<img src="https://raw.githubusercontent.com/nekokokutan/flare/main/media/screen-215.gif" width="49%" alt="Pick where Flare alerts show up">
 </p>
-<sub>game clip: <a href="https://www.youtube.com/watch?v=jq0Mp5ZscS4">CS2 with RTX On</a>, by stanley murasakie.</sub>
 
 ### ✦ [7ZONE plug-ins for After Effects](https://github.com/nekokokutan/ae-plugins)
 
@@ -80,10 +79,9 @@ a now-playing card for OBS. 19 layouts, song lyrics, colors from the album cover
 **[download](https://github.com/nekokokutan/nowbar/releases/latest)** · **[see more](https://github.com/nekokokutan/nowbar)**
 
 <p>
-<img src="https://raw.githubusercontent.com/nekokokutan/nowbar/main/media/skins-180.gif" width="49%" alt="Nowbar layouts">
-<img src="https://raw.githubusercontent.com/nekokokutan/nowbar/main/media/lyrics-180.gif" width="49%" alt="Nowbar: new looks, with lyrics that light up word by word">
+<img src="https://raw.githubusercontent.com/nekokokutan/nowbar/main/media/skins-192.gif" width="49%" alt="Nowbar layouts">
+<img src="https://raw.githubusercontent.com/nekokokutan/nowbar/main/media/lyrics-192.gif" width="49%" alt="Nowbar: new looks, with lyrics that light up word by word">
 </p>
-<sub>game behind it: <a href="https://redeclipse.net">Red Eclipse</a>, free and open source, CC BY-SA.</sub>
 
 ### ✦ [Whisk](https://github.com/nekokokutan/whisk) <sub>beta</sub>
 
