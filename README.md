@@ -53,7 +53,7 @@ VGen, Twitch, YouTube, X and more. alerts pop up on your screen, in any corner y
 **[download](https://github.com/nekokokutan/flare/releases/latest)** · **[see more](https://github.com/nekokokutan/flare)**
 
 <p>
-<img src="https://raw.githubusercontent.com/nekokokutan/flare/main/media/screen-215.gif" width="49%" alt="Flare: pick where your alerts show up">
+<img src="https://raw.githubusercontent.com/nekokokutan/flare/main/media/alert-2183.gif" width="49%" alt="Flare alerts on your screen">
 <img src="https://raw.githubusercontent.com/nekokokutan/flare/main/media/game-2182.gif" width="49%" alt="Flare game mode: alerts wait and show up when you leave the game">
 </p>
 <sub>game clip: <a href="https://www.youtube.com/watch?v=jq0Mp5ZscS4">CS2 with RTX On</a>, by stanley murasakie.</sub>
