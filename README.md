@@ -39,9 +39,10 @@ Rittomi puts your vtuber in OBS and moves its mouth when you talk. it waits in t
 **[download](https://github.com/nekokokutan/rittomi/releases/latest)** · **[see more](https://github.com/nekokokutan/rittomi)**
 
 <p>
-<img src="media/rittomi-live.gif" width="49%" alt="Rittomi live in OBS">
+<img src="https://raw.githubusercontent.com/nekokokutan/rittomi/main/media/live-obs-2.gif" width="49%" alt="Rittomi live in OBS">
 <img src="media/rittomi-studio.gif" width="49%" alt="Rittomi Studio">
 </p>
+<sub>game: <a href="https://redeclipse.net">Red Eclipse</a>, free and open source, CC BY-SA.</sub>
 
 ### ✦ [Flare](https://github.com/nekokokutan/flare) <sub>beta</sub>
 
