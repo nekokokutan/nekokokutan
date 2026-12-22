@@ -85,7 +85,7 @@ a now-playing card for OBS. 19 layouts, song lyrics, colors from the album cover
 
 ### ✦ [Whisk](https://github.com/nekokokutan/whisk) <sub>beta</sub>
 
-pc feeling full? one click frees up memory, another clears old temp files. it never touches the program you're using.
+pc feeling full? one click frees up memory, another clears old temp files. it never touches the program you're using. playing? turn on game mode and it frees memory when a game opens, then stays quiet.
 **[download](https://github.com/nekokokutan/whisk/releases/latest)** · **[see more](https://github.com/nekokokutan/whisk)**
 
 <p>
@@ -95,7 +95,7 @@ pc feeling full? one click frees up memory, another clears old temp files. it ne
 
 ### ✦ [Tikko](https://github.com/nekokokutan/tikko) <sub>beta</sub>
 
-how long did you really work on that? pick your programs and Tikko counts the time in each one, by itself. your times stay on your pc, unless you sign in to add up more than one.
+how long did you really work on that? pick your programs and Tikko counts the time in each one, by itself. set a daily goal and it tells you when you get there. your times stay on your pc, unless you sign in to add up more than one.
 **[download](https://github.com/nekokokutan/tikko/releases/latest)** · **[see more](https://github.com/nekokokutan/tikko)**
 
 <p>
