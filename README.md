@@ -67,9 +67,9 @@ VGen, Twitch, YouTube, X and more. alerts pop up on your screen, in any corner y
 **[download](https://github.com/nekokokutan/flare/releases/latest)** · **[see more](https://github.com/nekokokutan/flare)**
 
 <p>
-<img src="media/vigia-alert.gif" width="49%" alt="Flare alerts on your screen">
-<img src="media/vigia-game.gif" width="49%" alt="Flare game mode">
+<img src="https://raw.githubusercontent.com/nekokokutan/flare/main/media/game-215.gif" width="100%" alt="Flare game mode">
 </p>
+<sub>game clip: <a href="https://www.youtube.com/watch?v=jq0Mp5ZscS4">CS2 with RTX On</a>, by stanley murasakie.</sub>
 
 ### ✦ [Nowbar](https://github.com/nekokokutan/nowbar)
 
