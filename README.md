@@ -50,8 +50,9 @@ VGen, Twitch, YouTube, X and more. alerts pop up on your screen, in any corner y
 
 <p>
 <img src="https://raw.githubusercontent.com/nekokokutan/flare/main/media/alert-215.gif" width="49%" alt="Flare alerts on your screen">
-<img src="https://raw.githubusercontent.com/nekokokutan/flare/main/media/screen-215.gif" width="49%" alt="Pick where Flare alerts show up">
+<img src="https://raw.githubusercontent.com/nekokokutan/flare/main/media/game-2182.gif" width="49%" alt="Flare game mode: alerts wait and show up when you leave the game">
 </p>
+<sub>game clip: <a href="https://www.youtube.com/watch?v=jq0Mp5ZscS4">CS2 with RTX On</a>, by stanley murasakie.</sub>
 
 ### ✦ [7ZONE plug-ins for After Effects](https://github.com/nekokokutan/ae-plugins)
 
