@@ -95,7 +95,7 @@ pc feeling full? one click frees up memory, another clears old temp files. it ne
 
 ### ✦ [Tikko](https://github.com/nekokokutan/tikko) <sub>beta</sub>
 
-how long did you really work on that? pick your programs and Tikko counts the time in each one, by itself. your times stay on your pc.
+how long did you really work on that? pick your programs and Tikko counts the time in each one, by itself. your times stay on your pc, unless you sign in to add up more than one.
 **[download](https://github.com/nekokokutan/tikko/releases/latest)** · **[see more](https://github.com/nekokokutan/tikko)**
 
 <p>
