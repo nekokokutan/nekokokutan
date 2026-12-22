@@ -27,7 +27,7 @@ i also make 9 apps for animators, vtubers, discord servers and your pc under **7
 | **[Tikko](https://github.com/nekokokutan/tikko)** (beta) | counts the time you spend in each program | freelancers, anyone curious | free |
 | **[Flow](https://github.com/nekokokutan/flow)** | a bot that runs your Discord server | server owners | free, premium extras |
 
-<p align="center"><sub>all for windows, except Flow, which lives on Discord. downloads are on each app's Releases page, and every app page has an "Is it safe?" part.</sub></p>
+<p align="center"><sub>all for windows, except Flow, which lives on Discord. downloads are on each app's Releases page, and every app page has an "Is it safe?" part. what each one does with your data: <a href="https://github.com/nekokokutan/nekokokutan/blob/main/PRIVACY.md">privacy</a>.</sub></p>
 
 ---
 
