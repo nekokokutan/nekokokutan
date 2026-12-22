@@ -1,0 +1,14 @@
+Conheça nossos outros apps
+==========================
+Seção do "Sobre" de todos os apps. Tudo vem do apps.json (textos em PT e EN) e dos ícones <id>.png (128 px, fundo transparente), nesta mesma pasta.
+
+Como montar
+- Título: "Conheça nossos outros apps" em PT, "Our other apps" em EN. Embaixo, só os ícones lado a lado, com cerca de 40 px e uma lista que quebra linha.
+- Pule o próprio app (compare o "id").
+- Parar o mouse: balão do próprio app com o nome e a descrição. Nunca o balão padrão do Windows (title).
+- Clicar: abre "url" no navegador padrão. Só aceite links https://github.com/nekokokutan/
+- Teclado: Tab passa pelos ícones e mostra o mesmo balão, Enter abre. Nome do app no aria-label.
+- Leve os arquivos dentro do app. Não baixe nada da internet para mostrar a seção.
+
+Beta: Flare, Tikko e Whisk já têm o selo no ícone. Não escreva "beta" de novo no nome.
+Quando um app sair do beta, troque o ícone (os sem selo estão em icones-apps/sem-beta).
