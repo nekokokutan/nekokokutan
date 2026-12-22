@@ -1,7 +1,9 @@
 ### hey, i'm neko_kokutan ✦
 
-furry 2d animator & dev. hand-animated art, emotes & wallpapers.
-i also make 9 apps for animators, vtubers, discord servers and your pc under **7ZONE**. **never ai art.**
+**furry 2d animator & dev.** i draw and animate by hand, **never ai art.**
+**7ZONE** is the name on the 9 apps i make for animators, vtubers, streamers, discord servers and your pc.
+
+**new here?** vtuber? start with **[Rittomi](https://github.com/nekokokutan/rittomi)**, you can [try it in your browser](https://7zone.com.br/rittomi). commissions or streams? start with **[Flare](https://github.com/nekokokutan/flare)**.
 
 <p align="center">
 <a href="https://github.com/nekokokutan/rittomi"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nekokokutan/nekokokutan/main/media/apps/rittomi-dark.png"><img src="https://raw.githubusercontent.com/nekokokutan/nekokokutan/main/media/apps/rittomi-light.png" width="96" alt="Rittomi"></picture></a>
@@ -15,17 +17,17 @@ i also make 9 apps for animators, vtubers, discord servers and your pc under **7
 <a href="https://github.com/nekokokutan/flow"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nekokokutan/nekokokutan/main/media/apps/7zone-bot-dark.png"><img src="https://raw.githubusercontent.com/nekokokutan/nekokokutan/main/media/apps/7zone-bot-light.png" width="96" alt="Flow"></picture></a>
 </p>
 
-| app | what it does | who it's for | price |
-|---|---|---|---|
-| **[Rittomi](https://github.com/nekokokutan/rittomi)** | your character, live in OBS | vtubers | free |
-| **[Rittomi Studio](https://github.com/nekokokutan/rittomi)** | turns your PSD drawing into that moving character | vtubers, artists | free |
-| **[AE plug-ins](https://github.com/nekokokutan/ae-plugins)** | physics, 3D, light, particles and liquid in After Effects | animators | paid, free trial |
-| **[Nexus](https://github.com/nekokokutan/nexus)** | a panel with 40+ tools inside After Effects | animators | free |
-| **[Flare](https://github.com/nekokokutan/flare)** (beta) | alerts from your networks, on your PC or Discord | creators | free, open source |
-| **[Nowbar](https://github.com/nekokokutan/nowbar)** | shows the song you're playing on stream | streamers | free, open source |
-| **[Whisk](https://github.com/nekokokutan/whisk)** (beta) | frees up memory and clears old junk | anyone on windows | free |
-| **[Tikko](https://github.com/nekokokutan/tikko)** (beta) | counts the time you spend in each program | freelancers, anyone curious | free |
-| **[Flow](https://github.com/nekokokutan/flow)** | a bot that runs your Discord server | server owners | free, premium extras |
+| pick your app | what it does | who it's for | price | |
+|---|---|---|---|---|
+| **[Rittomi](https://github.com/nekokokutan/rittomi)** | your character, live in OBS | vtubers | free | [download](https://github.com/nekokokutan/rittomi/releases/latest) |
+| **[Rittomi Studio](https://github.com/nekokokutan/rittomi)** | turns your PSD drawing into that moving character | vtubers, artists | free | [download](https://github.com/nekokokutan/rittomi/releases/latest) |
+| **[AE plug-ins](https://github.com/nekokokutan/ae-plugins)** | physics, 3D, light, particles and liquid in After Effects | animators | paid, free trial | [download](https://github.com/nekokokutan/ae-plugins/releases/latest) |
+| **[Nexus](https://github.com/nekokokutan/nexus)** | a panel with 40+ tools inside After Effects | animators | free | [download](https://github.com/nekokokutan/nexus/releases/latest) |
+| **[Flare](https://github.com/nekokokutan/flare)** (beta) | alerts from your networks, on your PC or Discord | creators | free, open source | [download](https://github.com/nekokokutan/flare/releases/latest) |
+| **[Nowbar](https://github.com/nekokokutan/nowbar)** | shows the song you're playing on stream | streamers | free, open source | [download](https://github.com/nekokokutan/nowbar/releases/latest) |
+| **[Whisk](https://github.com/nekokokutan/whisk)** (beta) | frees up memory and clears temp files | anyone on windows | free | [download](https://github.com/nekokokutan/whisk/releases/latest) |
+| **[Tikko](https://github.com/nekokokutan/tikko)** (beta) | counts the time you spend in each program | freelancers, anyone curious | free | [download](https://github.com/nekokokutan/tikko/releases/latest) |
+| **[Flow](https://github.com/nekokokutan/flow)** | a bot that runs your Discord server | server owners | free, premium extras | [add](https://discord.com/oauth2/authorize?client_id=1511371146585571438&permissions=1421084191990&scope=bot%20applications.commands) |
 
 <p align="center"><sub>all for windows, except Flow, which lives on Discord. downloads are on each app's Releases page, and every app page has an "Is it safe?" part. what each one does with your data: <a href="https://github.com/nekokokutan/nekokokutan/blob/main/PRIVACY.md">privacy</a>.</sub></p>
 
@@ -40,6 +42,17 @@ Rittomi puts your vtuber in OBS and moves its mouth when you talk. it waits in t
 <img src="media/rittomi-live.gif" width="49%" alt="Rittomi live in OBS">
 <img src="media/rittomi-studio.gif" width="49%" alt="Rittomi Studio">
 </p>
+
+### ✦ [Flare](https://github.com/nekokokutan/flare) <sub>beta</sub>
+
+VGen, Twitch, YouTube, X and more. alerts pop up on your screen, in any corner you pick, and game mode holds them while you're in a fullscreen game, or shows them without taking your mouse. Discord is optional, and you can take your alerts to another pc.
+**[download](https://github.com/nekokokutan/flare/releases/latest)** · **[see more](https://github.com/nekokokutan/flare)**
+
+<p>
+<img src="https://raw.githubusercontent.com/nekokokutan/flare/main/media/alert-215.gif" width="49%" alt="Flare alerts on your screen">
+<img src="https://raw.githubusercontent.com/nekokokutan/flare/main/media/game-215.gif" width="49%" alt="Flare game mode">
+</p>
+<sub>game clip: <a href="https://www.youtube.com/watch?v=jq0Mp5ZscS4">CS2 with RTX On</a>, by stanley murasakie.</sub>
 
 ### ✦ [7ZONE plug-ins for After Effects](https://github.com/nekokokutan/ae-plugins)
 
@@ -60,17 +73,6 @@ browser, docs, subtitles, downloads, render queue and audio mixer, without leavi
 <img src="media/nexus-ease.gif" width="49%" alt="Nexus ease graph">
 <img src="media/nexus-search.gif" width="49%" alt="Nexus tool search">
 </p>
-
-### ✦ [Flare](https://github.com/nekokokutan/flare) <sub>beta</sub>
-
-VGen, Twitch, YouTube, X and more. alerts pop up on your screen, in any corner you pick, and game mode holds them while you're in a fullscreen game, or shows them without taking your mouse. Discord is optional, and you can take your alerts to another pc.
-**[download](https://github.com/nekokokutan/flare/releases/latest)** · **[see more](https://github.com/nekokokutan/flare)**
-
-<p>
-<img src="https://raw.githubusercontent.com/nekokokutan/flare/main/media/alert-215.gif" width="49%" alt="Flare alerts on your screen">
-<img src="https://raw.githubusercontent.com/nekokokutan/flare/main/media/game-215.gif" width="49%" alt="Flare game mode">
-</p>
-<sub>game clip: <a href="https://www.youtube.com/watch?v=jq0Mp5ZscS4">CS2 with RTX On</a>, by stanley murasakie.</sub>
 
 ### ✦ [Nowbar](https://github.com/nekokokutan/nowbar)
 
@@ -112,6 +114,14 @@ moderation, tickets, music, fishing, minigames and translation in one bot. nothi
 <img src="https://raw.githubusercontent.com/nekokokutan/flow/main/media/fish.gif" width="49%" alt="Flow fishing game">
 <img src="https://raw.githubusercontent.com/nekokokutan/flow/main/media/music.gif" width="49%" alt="Flow playing music in a voice call">
 </p>
+
+<details>
+<summary><b>🇧🇷 em português</b></summary>
+<br>
+
+animo e desenho à mão, e faço 9 apps com o nome **7ZONE**. é vtuber? comece pelo **[Rittomi](https://github.com/nekokokutan/rittomi)**: ele põe seu personagem ao vivo no OBS. vive de comissão ou faz live? comece pelo **[Flare](https://github.com/nekokokutan/flare)**: ele avisa quando chega algo nas suas redes. os apps têm português, e a lista com tudo está em **[7zone.com.br/apps](https://7zone.com.br/apps)**.
+
+</details>
 
 ### ✦ come say hi
 
