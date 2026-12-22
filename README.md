@@ -74,7 +74,7 @@ VGen, Twitch, YouTube, X and more. alerts pop up on your screen, in any corner y
 
 ### ✦ [Nowbar](https://github.com/nekokokutan/nowbar)
 
-a now-playing card for OBS. 11 layouts, colors from the album cover, works with Spotify, YouTube or any player.
+a now-playing card for OBS. 19 layouts, song lyrics, colors from the album cover, works with Spotify, YouTube or any player.
 **[download](https://github.com/nekokokutan/nowbar/releases/latest)** · **[see more](https://github.com/nekokokutan/nowbar)**
 
 <p>
