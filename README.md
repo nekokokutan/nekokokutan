@@ -61,7 +61,7 @@ browser, docs, subtitles, downloads, render queue and audio mixer, without leavi
 
 ### ✦ [Flare](https://github.com/nekokokutan/flare) <sub>beta</sub>
 
-VGen, Twitch, YouTube, X and more. alerts pop up on your screen, in any corner you pick, and game mode holds them while you're in a fullscreen game. Discord is optional. the app is in portuguese for now.
+VGen, Twitch, YouTube, X and more. alerts pop up on your screen, in any corner you pick, and game mode holds them while you're in a fullscreen game, or shows them without taking your mouse. Discord is optional.
 **[download](https://github.com/nekokokutan/flare/releases/latest)** · **[see more](https://github.com/nekokokutan/flare)**
 
 <p>
