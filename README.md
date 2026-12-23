@@ -80,12 +80,12 @@ browser, docs, subtitles, downloads, render queue and audio mixer, without leavi
 
 ### ✦ [Nowbar](https://github.com/nekokokutan/nowbar)
 
-a now-playing card for OBS. 19 layouts, song lyrics, colors from the album cover, your logo or @, and songs you can hide. works with Spotify, YouTube or any player.
+a now-playing card for OBS. 20 layouts (a tall one too), drag the pieces where you want, a pulse with the beat, song lyrics, colors from the album cover, your logo or @, and songs you can hide. works with Spotify, YouTube or any player.
 **[download](https://github.com/nekokokutan/nowbar/releases/latest)** · **[see more](https://github.com/nekokokutan/nowbar)**
 
 <p>
-<img src="https://raw.githubusercontent.com/nekokokutan/nowbar/main/media/skins-193.gif" width="49%" alt="Nowbar layouts">
-<img src="https://raw.githubusercontent.com/nekokokutan/nowbar/main/media/lyrics-193.gif" width="49%" alt="Nowbar: new looks, with lyrics that light up word by word">
+<img src="https://raw.githubusercontent.com/nekokokutan/nowbar/main/media/skins-1110.gif" width="49%" alt="Nowbar layouts">
+<img src="https://raw.githubusercontent.com/nekokokutan/nowbar/main/media/editor-1110.gif" width="49%" alt="Nowbar: drag the pieces of the card where you want them">
 </p>
 
 ### ✦ [Whisk](https://github.com/nekokokutan/whisk) <sub>beta</sub>
