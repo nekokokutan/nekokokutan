@@ -90,7 +90,7 @@ a now-playing card for OBS. 19 layouts, song lyrics, colors from the album cover
 
 ### ✦ [Whisk](https://github.com/nekokokutan/whisk) <sub>beta</sub>
 
-pc feeling full? one click frees up memory, another clears old temp files. it never touches the program you're using. playing? turn on game mode and it frees memory when a game opens, then stays quiet. it also tells you when a program freezes.
+pc feeling full? one click frees up memory, another clears temp files nobody is using, and you see the list first. it also finds big files and copies, shows your PC's health and temperatures, and tells you when a program freezes. playing? turn on game mode and it frees memory when a game opens, then stays quiet.
 **[download](https://github.com/nekokokutan/whisk/releases/latest)** · **[see more](https://github.com/nekokokutan/whisk)**
 
 <p>
